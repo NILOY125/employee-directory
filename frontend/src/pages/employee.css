@@ -1,0 +1,20 @@
+.employee-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f1f1f, #2c2c2c);
+  padding: 40px;
+}
+
+.employee-card {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.employee-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  width: 300px;
+}
